@@ -1,0 +1,9 @@
+{
+  "name": "krystopolis-relais",
+  "version": "1.0.0",
+  "description": "Serveur relais du jeu de cartes Krystopolis (salons à code).",
+  "main": "relais.js",
+  "scripts": { "start": "node relais.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "8.18.0" }
+}
