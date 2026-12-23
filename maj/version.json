@@ -1,1 +1,1 @@
-{"version":32,"pck":"maj_v32.pck","notes":"Emplacements corrigés. Le Trio de choc et les Cinq Mages indiquent désormais pourquoi un lieu est scellé, même après une destruction. Un lieu plein affiche le nombre de places occupées."}
+{"version":33,"pck":"maj_v33.pck","notes":"Correction du double affichage des cartes renvoyées en main après une transformation. Quand tu sélectionnes une carte, chaque lieu bloqué explique pourquoi. Les blocages temporaires indiquent la carte responsable. Clic et glisser-déposer plus précis."}
