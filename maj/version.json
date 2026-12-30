@@ -1,1 +1,1 @@
-{"version": 38, "pck": "maj_v38.pck", "notes": "Les cartes se révèlent au rythme de leurs répliques et de leurs sons. Les effets se jouent pendant la voix. Couper le son supprime l’attente audio. Le partage de decks par code de la v37 est inclus."}
+{"version": 39, "pck": "maj_v39.pck", "notes": "MA inverse désormais le coût et la Puissance de base de toutes tes cartes en main, dans les deux sens et sans limite. Les cartes jouées sous son effet gardent ces valeurs. En ligne, les deux joueurs doivent mettre à jour le jeu."}
